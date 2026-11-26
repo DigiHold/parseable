@@ -145,4 +145,4 @@ be closed. The reasoning is in the section above.
 
 MIT. See [LICENSE](LICENSE).
 
-Built by [Nicolas Lecocq](https://nicolaslecocq.com/).
+Built by [Nicolas Lecocq](https://nicolas-lecocq.com/en/).

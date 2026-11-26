@@ -30,5 +30,5 @@
 
 - Tool: https://resume.nicolaslecocq.com/
 - Source: https://github.com/DigiHold/parseable
-- Author: Nicolas Lecocq, https://nicolaslecocq.com/
+- Author: Nicolas Lecocq, https://nicolas-lecocq.com/en/
 - Licence: MIT
